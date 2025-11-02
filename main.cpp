@@ -30,6 +30,19 @@ int main() {
             case 3:
                 cout << "Au revoir!\n";
                 break;
+                // Ajouter un case 4 pour supprimer une tâche
+case 4:
+    int index;
+    cout << "Numéro de la tâche à supprimer: ";
+    cin >> index;
+    if(index > 0 && index <= tasks.size()) {
+        tasks.erase(tasks.begin() + index - 1);
+        cout << "Tâche supprimée!\n";
+    } else {
+        cout << "Numéro invalide.\n";
+    }
+    break;
+
             default:
                 cout << "Choix invalide.\n";
         }
